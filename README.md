@@ -24,13 +24,13 @@ AION2의 **랭킹 포인트 변화, 처치·사망 기록, 스킬별 피해**를
 자세한 사용법은 프로그램의 **설정 → 사용 설명서**에 있습니다.
 
 ## 화면 예시
-캐릭터와 상대 이름은 가렸습니다.
+화면의 이름과 숫자는 모두 예시로 만든 데이터입니다.
 
-**메인창** — 이번 구간의 포인트 변화, 오늘 누적, 랭킹
+**메인창** — 이번 구간의 포인트 변화, 오늘 누적, 랭킹, 목표 등수까지 남은 점수와 예상 등수, 가장 가까운 일정
 <br><img src="images/example-main.png" alt="메인창" width="300">
 
 **처치 명단** — 이 시간에 처치·사망한 상대와 포인트 (줄을 누르면 상세)
-<br><img src="images/example-killlist.png" alt="처치 명단" width="440">
+<br><img src="images/example-killlist.png" alt="처치 명단" width="560">
 
 **처치 상세** — 준 피해·받은 피해와 받은 회복을 스킬별로
 <br><img src="images/example-detail.png" alt="처치 상세" width="700">
